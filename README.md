@@ -137,6 +137,7 @@ A comprehensive, curated collection of the best free, freemium, and paid APIs fo
 
 | API | Description | Auth | HTTPS | Free |
 |-----|-------------|------|-------|------|
+| [FairValid](https://fairvalid.com/help/api) | Verify email addresses and check asynchronous verification jobs | `apiKey` | ✅ | 🆓 Freemium |
 | [Twilio](https://www.twilio.com/docs/usage/api) | SMS, voice, video, and WhatsApp messaging | `apiKey` | ✅ | 🆓 Freemium |
 | [SendGrid](https://sendgrid.com/solutions/email-api/) | Email delivery and marketing API | `apiKey` | ✅ | 🆓 Freemium |
 | [Mailgun](https://www.mailgun.com/) | Transactional email service | `apiKey` | ✅ | 🆓 Freemium |
