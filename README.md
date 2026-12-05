@@ -150,6 +150,7 @@ A comprehensive, curated collection of the best free, freemium, and paid APIs fo
 
 | API | Description | Auth | HTTPS | Free |
 |-----|-------------|------|-------|------|
+| [Fonsora Data Catalog](https://fonsora.net/agents/) | Find statistical datasets, inspect sources, and query open observations | `None` | ✅ | ✅ Free |
 | [Google Analytics API](https://developers.google.com/analytics) | Website and app analytics data | `OAuth` | ✅ | ✅ Free |
 | [Mixpanel API](https://developer.mixpanel.com/docs) | Product analytics and user tracking | `apiKey` | ✅ | 🆓 Freemium |
 | [Amplitude API](https://www.docs.developers.amplitude.com/) | Product analytics and behavioral data | `apiKey` | ✅ | 🆓 Freemium |
