@@ -198,6 +198,7 @@ A comprehensive, curated collection of the best free, freemium, and paid APIs fo
 | [IGDB](https://api-docs.igdb.com/) | Video game database and metadata | `apiKey` | ✅ | ✅ Free |
 | [PokéAPI](https://pokeapi.co/) | Pokémon data and sprites | None | ✅ | ✅ Free |
 | [Fortnite API](https://fortnite-api.com/) | Fortnite stats and cosmetics | None | ✅ | ✅ Free |
+| [TypeMatchup](https://www.typematchup.org/openapi.json) | Look up Pokémon types and calculate defensive weaknesses | None | ✅ | ✅ Free |
 
 ---
 
