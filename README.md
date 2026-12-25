@@ -72,6 +72,7 @@ A comprehensive, curated collection of the best free, freemium, and paid APIs fo
 | [Stability AI](https://platform.stability.ai/) | Image generation with Stable Diffusion | `apiKey` | ✅ | 💰 Paid |
 | [ElevenLabs](https://elevenlabs.io/) | AI voice generation and text-to-speech | `apiKey` | ✅ | 🆓 Freemium |
 | [AssemblyAI](https://www.assemblyai.com/) | Speech-to-text and audio intelligence | `apiKey` | ✅ | 🆓 Freemium |
+| [Vooqi API](https://vooqi.xyz/docs/) | Access Claude, GPT, and Gemini through a unified gateway | `apiKey` | ✅ | 💰 Paid |
 
 ---
 
